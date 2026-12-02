@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Windows Registry hives & temporary artifacts
+*.hive
+*.tmp
+*.log
+
+# Exported audit reports
+report.*
+audit_results.*
+linux_report.*
+defepass_report.*
+
+# OS metadata
+Thumbs.db
+.DS_Store
+Desktop.ini
